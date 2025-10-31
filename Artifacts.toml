@@ -1,252 +1,174 @@
 [[tree_sitter_php]]
 arch = "aarch64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "09b51e5a8a670604f2acae5d4f323726ddf24069"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "bf109372f5227b0aef28b0817897230ada427badb32ca24c09a3df6108d8ace1"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.aarch64-linux-gnu-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "946a3b754de44ff7bf7e7ef60cfb91f9e1ddf0ac"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "456b327f130f7ca6d74d1bfe89a5b7965d0b8f185aa031272f50ad236a1f3cdd"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.aarch64-linux-gnu-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "aarch64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "aab94611f679a07cc9eacba97b01927eb83f0715"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "3d1a0502f4570b94ec760a8195c280275e2d3284d135f439603f0b34a2888fae"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.aarch64-linux-musl-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "aarch64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "d778329cde4dfb485080d14a46fb03b29798523f"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "d566227591c6bb0aa9be12fdc0cbe86a53deab8aa6e3d47bc608ea84d875bdca"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.aarch64-linux-musl-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "armv7l"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "02c1ec468553d930157d66d9a9cefa83626cd054"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "f841e37389717d84d38870cf7e0481045485bdfde2826043f0f2ec9933dded96"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.armv7l-linux-gnueabihf-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "armv7l"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "00f2002e41b72fd0d3762f70e7b30bb2eff0d118"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "96f682fb0186e6d3dbb80375d8acf1b071b7d2a388a8ec3ad75e7c2b2e8a9ed9"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.armv7l-linux-gnueabihf-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "armv7l"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "24e4b4509e52bfd4a6aedb2a21522121435360bb"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "afbfc4abaacf6f707518ed03e72f42379e2be05be652e6849227de5bbdd5f71c"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.armv7l-linux-musleabihf-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "armv7l"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f71ec5c0136d0aaf768251e7c78328161ed8e94d"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "c9e35a4358f205428804c65698687ef6aa3fab5b78731f9ae7f5c665586f774c"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.armv7l-linux-musleabihf-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "ecc16ac6ec0f0f7eba9b844f91d3edfaca8cae6d"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "5fa4bf0480326d027d14f62c27c8ede5d95154fc0266da84c3b4bc08437c90a5"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.i686-linux-gnu-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "b8e91c048df487597faf21480396ffefddf498e1"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "d82206186605bd92e9edb484b6144e27310099ec16872d2dabe391eb0c94ab11"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.i686-linux-gnu-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "58ccb093177ce851add8195082ec89e78e870aa6"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "b55529ba17b2d9dbfd13ae69cce940e04c7474e2a8228d30f92785d087b5815a"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.i686-linux-musl-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "35c733a6c3399aa92c5d501dd1faffcb6a1354b2"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "e2e15ff5f76df9e30df760edeb3e8239fcde7b36f45ae92fd06b6db800689241"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.i686-linux-musl-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "i686"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "b66d8666e57dd0e8b4708fc78701ed4182f04f67"
-os = "windows"
-
-    [[tree_sitter_php.download]]
-    sha256 = "7167befb26f7a7034170e7a049a3338fdb82dcbe56ee2b72c1440777e440b1da"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.i686-w64-mingw32-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "i686"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "0c7931b04927c0310bfe260af100fb5c04b61911"
-os = "windows"
-
-    [[tree_sitter_php.download]]
-    sha256 = "d7767ce08f1587d54d1994073374370ecd8127462bdd74a2bcad85954999d70d"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.i686-w64-mingw32-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "a290d6236fe9a4340179106f584ecf36372471ad"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "60dfd8476adcfc7bbc05a799e5e5fced9a6e3fa06e9f762cfb212194e0ab990e"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.powerpc64le-linux-gnu-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "powerpc64le"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "f267d1411dbe1d667c564e25ffaadf1fafafd7b9"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "5e44ea0405b5d247f6aa9db3dfc90a9b36d9d203cc835006523403cde21e2a4c"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.powerpc64le-linux-gnu-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "1f2cd197d50dc61da20427af6e90f2e5893202df"
+git-tree-sha1 = "7057395f1c3553402467883285d49c9170fbf2ae"
 os = "macos"
 
     [[tree_sitter_php.download]]
-    sha256 = "f94816d78f90f4c9e1a14eee9f5434ec2194fbc9287404c0f63e394b0caa39b9"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-apple-darwin14-cxx03.tar.gz"
+    sha256 = "43f4d876c4a3db424bd1d73cef09a560e0abbde72bd90c203bf7f358736c8734"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.aarch64-apple-darwin.tar.gz"
+[[tree_sitter_php]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "d039e6d2c2c1ba5046acdb125028df6643ba2c6a"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "23f7fa22d70ecfc2d2c6ed1e9367fa8a1770a35c1f4146812ee4b8f441ba96ba"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.aarch64-linux-gnu-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "eaf552926cd6f376f260acff835840f601eb3043"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "b89dbead02d3d86215079ae8bf4cabda3bd774b22b401c528ae418d3a452a87b"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.aarch64-linux-musl-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "aarch64"
+git-tree-sha1 = "95527ca2165c908865b901f480722df9e78b9b8f"
+os = "freebsd"
+
+    [[tree_sitter_php.download]]
+    sha256 = "3818d192948880ccc2b263e9d2d57ae0c4cc6502cb97e1a6b14aed1f607b00be"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.aarch64-unknown-freebsd.tar.gz"
+[[tree_sitter_php]]
+arch = "armv6l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "3501b972ae62dce41989688d571e80fa91f7913b"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "c29ec403d394dc23bae7d4d4078d589f1132c2cc34acd8de903064388925cb9d"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.armv6l-linux-gnueabihf-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "armv6l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "6fe899921837cc772be953e714c92fa7bbd76dbc"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "7c578f7eac3306e7ef1d7f6ee01ddae190d272e6d9801bace2ac6dd431701200"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.armv6l-linux-musleabihf-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "c3745b2dc7e7a0513a0c21607828922506dde93e"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "02c069bd66b904aa176aac825434d3ec5c86c41dbe392bb5b47228652ceba3e1"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.armv7l-linux-gnueabihf-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "fe98883fcd363e8441b68b06207fd4a524f3867c"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "83c923840ac5d874e713f9a91dd46856ab0dc04f96912fb902820349edaeea2a"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.armv7l-linux-musleabihf-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "42c12f13da4e39ba5a9e31bf8995e747cc27c53d"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "afa8347e5bb0df1dcc840d64b3aaaf9442c900652b569ec3ea6d22dec525021a"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.i686-linux-gnu-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "dae6752034724897a2747ae1ef456fbdc00008ab"
+libc = "musl"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "03c32105497f75f3ea4d7a4512e549f2389a32649d33a766cb2172a418369b17"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.i686-linux-musl-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "i686"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "f7602367804e0169d9b6962a63e5839a364ef036"
+os = "windows"
+
+    [[tree_sitter_php.download]]
+    sha256 = "db9941ca1ee14945549881dfce83d2e6902ba6963dba1fb032af20170752c1a2"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.i686-w64-mingw32-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "23a8b9386af4175fb401dba3cd8d0a4269980ed8"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "4dc2913d07a473adf0f44e66c4581e336831336aeaa444d6d1d909cd3bbd6539"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[tree_sitter_php]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "313821c7aaa6414e5db2150e8b171fb77cdd7b8a"
+libc = "glibc"
+os = "linux"
+
+    [[tree_sitter_php.download]]
+    sha256 = "4c81a156e1c942efab7e3c70f2b92d9473ab75300a6ac5dd0e9aa5dd88b1123c"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.riscv64-linux-gnu-cxx11.tar.gz"
 [[tree_sitter_php]]
 arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "3b1d968ca1d2d46eafbccd8c9506ea33ba86e912"
+git-tree-sha1 = "13c622d523fa5d1d4fdd798b676cc69ffede91e6"
 os = "macos"
 
     [[tree_sitter_php.download]]
-    sha256 = "4874bd2f40b31e0b52dab94aff7e3e10d16600b1cd49da1a817d872e4dd33b86"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-apple-darwin14-cxx11.tar.gz"
+    sha256 = "004dd0784280018f8adda5e737c14d58984cb953c9539b6f9efa87439e9de7c6"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.x86_64-apple-darwin.tar.gz"
 [[tree_sitter_php]]
 arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "bc7161a4b5af271875f0e19e976d3aa1235b15e6"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "399bcb84c6428e484beaeb89b6e8703a665800ac"
 libc = "glibc"
 os = "linux"
 
     [[tree_sitter_php.download]]
-    sha256 = "1c0325e83b4f416ff9077c2abcc6745bef804a9cae25f7c10223133d2d46e7fe"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-linux-gnu-cxx03.tar.gz"
+    sha256 = "ec3cf2052bd098715f4f51d61a01ef45ed29ffcf0671b6e4392a5e31d1e29867"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.x86_64-linux-gnu-cxx11.tar.gz"
 [[tree_sitter_php]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6a5e3f217886771770f173b70a1e8e9ae965438c"
-libc = "glibc"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "599584bb917648a4fb4dfb118f34b142d7b7c04cf2d433edb46418906b9c0b96"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-linux-gnu-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "66801bf50efd0c19a91ae89b3a97900f36d0a6f9"
+git-tree-sha1 = "abc37ac3f32cf53233668d93fc8c74d562273188"
 libc = "musl"
 os = "linux"
 
     [[tree_sitter_php.download]]
-    sha256 = "09ee6e6fed6fb2e61ba4240324adf65006fde4ca9888ce962e9a4a564a735e9d"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-linux-musl-cxx03.tar.gz"
+    sha256 = "b34f7920f6465d0bb34d14e16ba50ac759cd6fdc4cec71bc8136865702e5263c"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.x86_64-linux-musl-cxx11.tar.gz"
 [[tree_sitter_php]]
 arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "1042cb66a19392ddc20a0a5c8e73be0b6cd86533"
-libc = "musl"
-os = "linux"
-
-    [[tree_sitter_php.download]]
-    sha256 = "d566c40a59844501ac709f8e3f3876fd811d0faa45f67740cfff8d9d686f1ce2"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-linux-musl-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "d42d473d09999f6215251c131f50cdbc30a1936a"
+git-tree-sha1 = "4d24c29c003267696de167e4297b1f157276e158"
 os = "freebsd"
 
     [[tree_sitter_php.download]]
-    sha256 = "f80c9a6442d07bc0f41395f3908c5704da95576c5436254338c6c848fbee0426"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-unknown-freebsd11.1-cxx03.tar.gz"
+    sha256 = "8f2248547b96713dd4ec10c7bbe5040368223c7cc47ad07487fbdbd849310b45"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.x86_64-unknown-freebsd.tar.gz"
 [[tree_sitter_php]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f9f51c8aba1d74c830a620029160504dd3026af1"
-os = "freebsd"
-
-    [[tree_sitter_php.download]]
-    sha256 = "e5d1da42f52ba884604df7ff45dfab818e524a596c76e0e7a5ac381ff5759927"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-unknown-freebsd11.1-cxx11.tar.gz"
-[[tree_sitter_php]]
-arch = "x86_64"
-cxxstring_abi = "cxx03"
-git-tree-sha1 = "93ce1d8117ae1245e8474a0634ad8bbc9d38b8f3"
+git-tree-sha1 = "ae33446ed7fbbfc84aaef23c559a6ae1c24cbfb7"
 os = "windows"
 
     [[tree_sitter_php.download]]
-    sha256 = "4f4ed31bff1dfeec89be14618293bc56e380cb398d6f63836352dc3e1b70863e"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-w64-mingw32-cxx03.tar.gz"
-[[tree_sitter_php]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "71ce24ca2aec0ad6d7b0e2dc63fa1f1a8616add1"
-os = "windows"
-
-    [[tree_sitter_php.download]]
-    sha256 = "1add0c0bf2362a575d872bddc52a1d67486d88e636a984368a80e1a850af25cd"
-    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.16.2+0/tree_sitter_php.v0.16.2.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "7d6be921f7116b495a37bc512fe8c3718d28a6d8c7682f5b81a01789239edc1a"
+    url = "https://github.com/JuliaBinaryWrappers/tree_sitter_php_jll.jl/releases/download/tree_sitter_php-v0.24.2+0/tree_sitter_php.v0.24.2.x86_64-w64-mingw32-cxx11.tar.gz"
